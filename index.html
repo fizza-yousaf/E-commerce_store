@@ -1,0 +1,3439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================================
+         META
+         ===================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="ShopEase is a modern online store offering premium fashion, electronics, shoes and accessories."
+    >
+
+    <meta
+        name="keywords"
+        content="ecommerce, online store, fashion, electronics, shoes, accessories, shopping"
+    >
+
+    <meta
+        name="author"
+        content="ShopEase"
+    >
+
+    <meta
+        name="theme-color"
+        content="#111827"
+    >
+
+    <title>
+        ShopEase — Modern Online Store
+    </title>
+
+
+    <!-- =====================================================
+         FONTS
+         ===================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         FONT AWESOME
+         ===================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- =====================================================
+         MAIN CSS
+         ===================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     PAGE LOADER
+     ========================================================= -->
+
+<div
+    class="page-loader"
+    id="pageLoader"
+    aria-hidden="true"
+>
+
+    <div class="loader-spinner"></div>
+
+</div>
+
+
+<!-- =========================================================
+     ANNOUNCEMENT BAR
+     ========================================================= -->
+
+<div class="announcement-bar">
+
+    <div class="container announcement-container">
+
+        <p>
+            <i class="fa-solid fa-truck-fast"></i>
+
+            Free shipping on orders over $75
+        </p>
+
+        <a href="#featured">
+            Shop Now
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+
+<header
+    class="site-header"
+    id="siteHeader"
+>
+
+    <div class="container header-container">
+
+
+        <!-- LOGO -->
+
+        <a
+            href="#"
+            class="site-logo"
+            aria-label="ShopEase home"
+        >
+
+            <span class="logo-mark">
+                S
+            </span>
+
+            <span class="logo-text">
+                Shop<span>Ease</span>
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP / MOBILE NAVIGATION -->
+
+        <nav
+            class="main-navigation"
+            id="mainNavigation"
+            aria-label="Main navigation"
+        >
+
+            <a
+                href="#home"
+                class="nav-link active"
+            >
+                Home
+            </a>
+
+            <a
+                href="#categories"
+                class="nav-link"
+            >
+                Categories
+            </a>
+
+            <a
+                href="#featured"
+                class="nav-link"
+            >
+                Products
+            </a>
+
+            <a
+                href="#deals"
+                class="nav-link"
+            >
+                Deals
+            </a>
+
+            <a
+                href="#about"
+                class="nav-link"
+            >
+                About
+            </a>
+
+            <a
+                href="#contact"
+                class="nav-link"
+            >
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- HEADER ACTIONS -->
+
+        <div class="header-actions">
+
+
+            <!-- SEARCH -->
+
+            <button
+                type="button"
+                class="header-action search-toggle"
+                id="searchToggle"
+                aria-label="Open search"
+                aria-expanded="false"
+            >
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <!-- ACCOUNT -->
+
+            <div class="account-wrapper">
+
+                <button
+                    type="button"
+                    class="header-action account-button"
+                    id="accountButton"
+                    aria-label="Account"
+                    aria-expanded="false"
+                >
+
+                    <i class="fa-regular fa-user"></i>
+
+                </button>
+
+
+                <div
+                    class="account-dropdown"
+                    id="accountDropdown"
+                >
+
+                    <div class="account-dropdown-header">
+
+                        <strong>
+                            Welcome to ShopEase
+                        </strong>
+
+                        <span>
+                            Manage your account
+                        </span>
+
+                    </div>
+
+                    <a href="#login">
+                        <i class="fa-regular fa-user"></i>
+                        Login
+                    </a>
+
+                    <a href="#register">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Create Account
+                    </a>
+
+                    <a href="#orders">
+                        <i class="fa-solid fa-box"></i>
+                        My Orders
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- WISHLIST -->
+
+            <button
+                type="button"
+                class="header-action wishlist-link"
+                id="wishlistLink"
+                aria-label="Open wishlist"
+            >
+
+                <i class="fa-regular fa-heart"></i>
+
+                <span class="wishlist-count">
+                    0
+                </span>
+
+            </button>
+
+
+            <!-- CART -->
+
+            <button
+                type="button"
+                class="header-action cart-link"
+                id="cartLink"
+                aria-label="Open shopping cart"
+            >
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span class="cart-count">
+                    0
+                </span>
+
+            </button>
+
+
+            <!-- MOBILE MENU -->
+
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNavigation"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- SEARCH PANEL -->
+
+    <div
+        class="search-panel"
+        id="searchPanel"
+    >
+
+        <div class="container">
+
+            <form
+                class="search-form"
+                id="searchForm"
+            >
+
+                <div class="search-input-wrapper">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="search"
+                        class="search-input"
+                        id="searchInput"
+                        placeholder="Search products..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        type="button"
+                        class="search-clear"
+                        id="searchClear"
+                        aria-label="Clear search"
+                    >
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    Search
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN
+     ========================================================= -->
+
+<main>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+
+<section
+    class="hero-section"
+    id="home"
+>
+
+    <div class="container">
+
+        <div class="hero-grid">
+
+
+            <!-- HERO CONTENT -->
+
+            <div class="hero-content">
+
+                <span class="section-eyebrow">
+                    <i class="fa-solid fa-sparkles"></i>
+                    New Collection 2026
+                </span>
+
+
+                <h1>
+                    Everything you need,
+                    <span>all in one place.</span>
+                </h1>
+
+
+                <p>
+                    Discover premium products designed
+                    to make your everyday life better.
+                    Shop fashion, electronics, accessories
+                    and more.
+                </p>
+
+
+                <div class="hero-actions">
+
+                    <a
+                        href="#featured"
+                        class="btn btn-primary btn-large"
+                    >
+                        Shop Collection
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#categories"
+                        class="btn btn-outline btn-large"
+                    >
+                        Explore Categories
+                    </a>
+
+                </div>
+
+
+                <!-- TRUST ITEMS -->
+
+                <div class="hero-trust">
+
+                    <div class="trust-item">
+
+                        <div class="trust-icon">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Secure Payment
+                            </strong>
+
+                            <span>
+                                100% protected
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="trust-item">
+
+                        <div class="trust-icon">
+
+                            <i class="fa-solid fa-truck-fast"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Fast Delivery
+                            </strong>
+
+                            <span>
+                                Worldwide shipping
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+            <div class="hero-visual">
+
+                <div class="hero-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85"
+                        alt="Modern shopping collection"
+                        class="hero-image"
+                    >
+
+                </div>
+
+
+                <!-- FLOATING RATING -->
+
+                <div class="hero-floating-card">
+
+                    <div class="floating-icon">
+
+                        <i class="fa-solid fa-star"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            4.9/5
+                        </strong>
+
+                        <span>
+                            Customer Rating
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLOATING PRODUCT -->
+
+                <div class="hero-product-card">
+
+                    <span>
+                        Trending
+                    </span>
+
+                    <strong>
+                        Premium Collection
+                    </strong>
+
+                    <a href="#featured">
+                        Explore
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     BRAND TRUST
+     ========================================================= -->
+
+<section class="brand-section">
+
+    <div class="container">
+
+        <p class="brand-label">
+            Trusted by thousands of happy customers
+        </p>
+
+
+        <div class="brand-grid">
+
+            <span>
+                NOVA
+            </span>
+
+            <span>
+                VERTEX
+            </span>
+
+            <span>
+                LUMINA
+            </span>
+
+            <span>
+                MONO
+            </span>
+
+            <span>
+                APEX
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CATEGORIES
+     ========================================================= -->
+
+<section
+    class="categories-section section"
+    id="categories"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="section-eyebrow">
+                    Explore Collection
+                </span>
+
+                <h2>
+                    Shop by category
+                </h2>
+
+                <p>
+                    Find exactly what you're looking for
+                    from our carefully selected categories.
+                </p>
+
+            </div>
+
+
+            <a
+                href="#featured"
+                class="text-link"
+            >
+                View all
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="categories-grid">
+
+
+            <!-- FASHION -->
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Fashion"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=80"
+                        alt="Fashion collection"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="category-overlay"></div>
+
+                <div class="category-content">
+
+                    <span>
+                        120+ Products
+                    </span>
+
+                    <h3>
+                        Fashion
+                    </h3>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </button>
+
+
+            <!-- ELECTRONICS -->
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Electronics"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?auto=format&fit=crop&w=700&q=80"
+                        alt="Electronics collection"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="category-overlay"></div>
+
+                <div class="category-content">
+
+                    <span>
+                        85+ Products
+                    </span>
+
+                    <h3>
+                        Electronics
+                    </h3>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </button>
+
+
+            <!-- SHOES -->
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Shoes"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"
+                        alt="Shoes collection"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="category-overlay"></div>
+
+                <div class="category-content">
+
+                    <span>
+                        70+ Products
+                    </span>
+
+                    <h3>
+                        Shoes
+                    </h3>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </button>
+
+
+            <!-- ACCESSORIES -->
+
+            <button
+                type="button"
+                class="category-card"
+                data-category="Accessories"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=80"
+                        alt="Accessories collection"
+                        loading="lazy"
+                    >
+
+                </div>
+
+                <div class="category-overlay"></div>
+
+                <div class="category-content">
+
+                    <span>
+                        95+ Products
+                    </span>
+
+                    <h3>
+                        Accessories
+                    </h3>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURED PRODUCTS
+     ========================================================= -->
+
+<section
+    class="products-section section"
+    id="featured"
+>
+
+    <div class="container">
+
+
+        <!-- SECTION HEADER -->
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="section-eyebrow">
+                    Best Sellers
+                </span>
+
+                <h2>
+                    Featured products
+                </h2>
+
+                <p>
+                    Our most loved products, selected
+                    based on customer favorites.
+                </p>
+
+            </div>
+
+
+            <a
+                href="#all-products"
+                class="text-link"
+            >
+                View all products
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <!-- PRODUCT TOOLBAR -->
+
+        <div class="product-toolbar">
+
+
+            <!-- FILTER -->
+
+            <div class="filter-buttons">
+
+                <button
+                    type="button"
+                    class="filter-button active"
+                    data-category="All"
+                >
+                    All
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-category="Fashion"
+                >
+                    Fashion
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-category="Electronics"
+                >
+                    Electronics
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-category="Shoes"
+                >
+                    Shoes
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-button"
+                    data-category="Accessories"
+                >
+                    Accessories
+                </button>
+
+            </div>
+
+
+            <!-- SORT -->
+
+            <div class="sort-wrapper">
+
+                <label for="sortProducts">
+                    Sort by
+                </label>
+
+                <select
+                    id="sortProducts"
+                    class="sort-select"
+                >
+
+                    <option value="featured">
+                        Featured
+                    </option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="name-az">
+                        Name: A-Z
+                    </option>
+
+                    <option value="name-za">
+                        Name: Z-A
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+
+        <div
+            class="products-grid"
+            id="productsGrid"
+        >
+
+
+            <!-- =================================================
+                 PRODUCT 1
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="1"
+                data-name="Classic Premium T-Shirt"
+                data-price="39.99"
+                data-category="Fashion"
+                data-rating="4.8"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
+                        alt="Classic Premium T-Shirt"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <span class="product-badge">
+                        New
+                    </span>
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="1"
+                        aria-label="Add Classic Premium T-Shirt to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="1"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Fashion
+                    </span>
+
+                    <h3 class="product-name">
+                        Classic Premium T-Shirt
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.8 (124)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $39.99
+                            </span>
+
+                            <span class="old-price">
+                                $49.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="1"
+                            aria-label="Add Classic Premium T-Shirt to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 2
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="2"
+                data-name="Minimal Smart Watch"
+                data-price="129.99"
+                data-category="Electronics"
+                data-rating="4.9"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"
+                        alt="Minimal Smart Watch"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+                    <span class="product-badge sale">
+                        -20%
+                    </span>
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="2"
+                        aria-label="Add Minimal Smart Watch to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="2"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Electronics
+                    </span>
+
+                    <h3 class="product-name">
+                        Minimal Smart Watch
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.9 (89)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $129.99
+                            </span>
+
+                            <span class="old-price">
+                                $159.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="2"
+                            aria-label="Add Minimal Smart Watch to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 3
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="3"
+                data-name="Urban Leather Backpack"
+                data-price="69.99"
+                data-category="Accessories"
+                data-rating="4.7"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80"
+                        alt="Urban Leather Backpack"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="3"
+                        aria-label="Add Urban Leather Backpack to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="3"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Accessories
+                    </span>
+
+                    <h3 class="product-name">
+                        Urban Leather Backpack
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.7 (76)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $69.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="3"
+                            aria-label="Add Urban Leather Backpack to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 4
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="4"
+                data-name="Classic Running Sneakers"
+                data-price="89.99"
+                data-category="Shoes"
+                data-rating="4.8"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"
+                        alt="Classic Running Sneakers"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <span class="product-badge">
+                        Popular
+                    </span>
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="4"
+                        aria-label="Add Classic Running Sneakers to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="4"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Shoes
+                    </span>
+
+                    <h3 class="product-name">
+                        Classic Running Sneakers
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.8 (213)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $89.99
+                            </span>
+
+                            <span class="old-price">
+                                $109.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="4"
+                            aria-label="Add Classic Running Sneakers to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 5
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="5"
+                data-name="Wireless Headphones"
+                data-price="99.99"
+                data-category="Electronics"
+                data-rating="4.6"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"
+                        alt="Wireless Headphones"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <span class="product-badge sale">
+                        -15%
+                    </span>
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="5"
+                        aria-label="Add Wireless Headphones to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="5"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Electronics
+                    </span>
+
+                    <h3 class="product-name">
+                        Wireless Headphones
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.6 (154)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $99.99
+                            </span>
+
+                            <span class="old-price">
+                                $119.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="5"
+                            aria-label="Add Wireless Headphones to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 6
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="6"
+                data-name="Premium Casual Jacket"
+                data-price="119.99"
+                data-category="Fashion"
+                data-rating="4.9"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=80"
+                        alt="Premium Casual Jacket"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="6"
+                        aria-label="Add Premium Casual Jacket to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="6"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Fashion
+                    </span>
+
+                    <h3 class="product-name">
+                        Premium Casual Jacket
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.9 (98)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $119.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="6"
+                            aria-label="Add Premium Casual Jacket to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 7
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="7"
+                data-name="Minimalist Wrist Watch"
+                data-price="149.99"
+                data-category="Accessories"
+                data-rating="4.8"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=80"
+                        alt="Minimalist Wrist Watch"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <span class="product-badge">
+                        New
+                    </span>
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="7"
+                        aria-label="Add Minimalist Wrist Watch to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="7"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Accessories
+                    </span>
+
+                    <h3 class="product-name">
+                        Minimalist Wrist Watch
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.8 (67)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $149.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="7"
+                            aria-label="Add Minimalist Wrist Watch to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 PRODUCT 8
+                 ================================================= -->
+
+            <article
+                class="product-card"
+                data-id="8"
+                data-name="Everyday Canvas Sneakers"
+                data-price="74.99"
+                data-category="Shoes"
+                data-rating="4.7"
+            >
+
+                <div class="product-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=80"
+                        alt="Everyday Canvas Sneakers"
+                        class="product-image"
+                        loading="lazy"
+                    >
+
+
+                    <button
+                        type="button"
+                        class="wishlist-button"
+                        data-id="8"
+                        aria-label="Add Everyday Canvas Sneakers to wishlist"
+                        aria-pressed="false"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="quick-view"
+                            data-id="8"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                            Quick View
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <span class="product-category">
+                        Shoes
+                    </span>
+
+                    <h3 class="product-name">
+                        Everyday Canvas Sneakers
+                    </h3>
+
+
+                    <div class="product-rating">
+
+                        <div class="stars">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+
+                        </div>
+
+                        <span>
+                            4.7 (112)
+                        </span>
+
+                    </div>
+
+
+                    <div class="product-bottom">
+
+                        <div class="product-price">
+
+                            <span class="current-price">
+                                $74.99
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="add-to-cart"
+                            data-id="8"
+                            aria-label="Add Everyday Canvas Sneakers to cart"
+                        >
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- NO PRODUCTS -->
+
+        <div
+            class="no-products"
+            id="noProducts"
+            hidden
+        >
+
+            <i class="fa-solid fa-box-open"></i>
+
+            <h3>
+                No products found
+            </h3>
+
+            <p>
+                Try another search or category.
+            </p>
+
+            <button
+                type="button"
+                class="btn btn-primary reset-products"
+            >
+                Show All Products
+            </button>
+
+        </div>
+
+
+        <!-- LOAD MORE -->
+
+        <div class="products-footer">
+
+            <button
+                type="button"
+                class="btn btn-outline load-more"
+                id="loadMore"
+            >
+                Load More Products
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DEAL / PROMOTIONAL SECTION
+     ========================================================= -->
+
+<section
+    class="deal-section section"
+    id="deals"
+>
+
+    <div class="container">
+
+        <div class="deal-card">
+
+
+            <div class="deal-content">
+
+                <span class="section-eyebrow">
+                    Limited Time Offer
+                </span>
+
+                <h2>
+                    Summer sale is
+                    <span>live.</span>
+                </h2>
+
+                <p>
+                    Get up to 40% off selected products.
+                    Don't miss out on our biggest seasonal
+                    collection.
+                </p>
+
+
+                <!-- COUNTDOWN -->
+
+                <div
+                    class="countdown"
+                    id="countdown"
+                >
+
+                    <div class="countdown-item">
+
+                        <strong id="countDays">
+                            00
+                        </strong>
+
+                        <span>
+                            Days
+                        </span>
+
+                    </div>
+
+
+                    <div class="countdown-separator">
+                        :
+                    </div>
+
+
+                    <div class="countdown-item">
+
+                        <strong id="countHours">
+                            00
+                        </strong>
+
+                        <span>
+                            Hours
+                        </span>
+
+                    </div>
+
+
+                    <div class="countdown-separator">
+                        :
+                    </div>
+
+
+                    <div class="countdown-item">
+
+                        <strong id="countMinutes">
+                            00
+                        </strong>
+
+                        <span>
+                            Minutes
+                        </span>
+
+                    </div>
+
+
+                    <div class="countdown-separator">
+                        :
+                    </div>
+
+
+                    <div class="countdown-item">
+
+                        <strong id="countSeconds">
+                            00
+                        </strong>
+
+                        <span>
+                            Seconds
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="#featured"
+                    class="btn btn-light btn-large"
+                >
+                    Shop the Sale
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="deal-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=85"
+                    alt="ShopEase summer sale"
+                    loading="lazy"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURES
+     ========================================================= -->
+
+<section class="features-section section">
+
+    <div class="container">
+
+        <div class="features-grid">
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Free Shipping
+                    </h3>
+
+                    <p>
+                        Free shipping on orders over $75
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Easy Returns
+                    </h3>
+
+                    <p>
+                        30-day hassle-free returns
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Secure Payment
+                    </h3>
+
+                    <p>
+                        Your payment information is protected
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        24/7 Support
+                    </h3>
+
+                    <p>
+                        We're always here to help
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+     ========================================================= -->
+
+<section
+    class="about-section section"
+    id="about"
+>
+
+    <div class="container">
+
+        <div class="about-grid">
+
+
+            <div class="about-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=85"
+                    alt="ShopEase shopping experience"
+                    loading="lazy"
+                >
+
+            </div>
+
+
+            <div class="about-content">
+
+                <span class="section-eyebrow">
+                    About ShopEase
+                </span>
+
+                <h2>
+                    Shopping should feel
+                    <span>simple.</span>
+                </h2>
+
+                <p>
+                    ShopEase was created with one simple
+                    idea: make online shopping easier,
+                    faster and more enjoyable.
+                </p>
+
+                <p>
+                    We carefully select every product in
+                    our collection so you can shop with
+                    confidence and discover products
+                    you'll genuinely love.
+                </p>
+
+
+                <div class="about-stats">
+
+                    <div>
+
+                        <strong>
+                            10K+
+                        </strong>
+
+                        <span>
+                            Happy Customers
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            500+
+                        </strong>
+
+                        <span>
+                            Products
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            25+
+                        </strong>
+
+                        <span>
+                            Countries
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="#contact"
+                    class="btn btn-primary"
+                >
+                    Learn More
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TESTIMONIALS
+     ========================================================= -->
+
+<section class="testimonials-section section">
+
+    <div class="container">
+
+
+        <div class="section-heading centered">
+
+            <div>
+
+                <span class="section-eyebrow">
+                    Customer Reviews
+                </span>
+
+                <h2>
+                    Loved by our customers
+                </h2>
+
+                <p>
+                    See what our customers have to say
+                    about their ShopEase experience.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="testimonials-grid">
+
+
+            <!-- REVIEW 1 -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <blockquote>
+                    “The quality is excellent and the
+                    delivery was much faster than I expected.
+                    I'll definitely shop here again.”
+                </blockquote>
+
+
+                <div class="customer">
+
+                    <div class="customer-avatar">
+                        A
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Amelia Roberts
+                        </strong>
+
+                        <span>
+                            Verified Customer
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- REVIEW 2 -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <blockquote>
+                    “Beautiful website, easy checkout and
+                    great products. The whole shopping
+                    experience feels premium.”
+                </blockquote>
+
+
+                <div class="customer">
+
+                    <div class="customer-avatar">
+                        D
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Daniel Wilson
+                        </strong>
+
+                        <span>
+                            Verified Customer
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- REVIEW 3 -->
+
+            <article class="testimonial-card">
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+
+                </div>
+
+                <blockquote>
+                    “I found exactly what I needed and the
+                    product looked even better in person.
+                    Highly recommended.”
+                </blockquote>
+
+
+                <div class="customer">
+
+                    <div class="customer-avatar">
+                        S
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Sophia Miller
+                        </strong>
+
+                        <span>
+                            Verified Customer
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     NEWSLETTER
+     ========================================================= -->
+
+<section class="newsletter-section">
+
+    <div class="container">
+
+        <div class="newsletter-card">
+
+
+            <div class="newsletter-content">
+
+                <span class="section-eyebrow">
+                    Stay Updated
+                </span>
+
+                <h2>
+                    Get the latest deals
+                    <span>in your inbox.</span>
+                </h2>
+
+                <p>
+                    Subscribe to our newsletter and receive
+                    exclusive offers, new arrivals and
+                    shopping inspiration.
+                </p>
+
+            </div>
+
+
+            <form
+                class="newsletter-form"
+                id="newsletterForm"
+            >
+
+                <div class="newsletter-input">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Enter your email address"
+                        required
+                        autocomplete="email"
+                    >
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    Subscribe
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <small>
+                    No spam. Unsubscribe anytime.
+                </small>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+
+<section
+    class="contact-section section"
+    id="contact"
+>
+
+    <div class="container">
+
+        <div class="contact-grid">
+
+
+            <div class="contact-content">
+
+                <span class="section-eyebrow">
+                    Get In Touch
+                </span>
+
+                <h2>
+                    Have a question?
+                    <span>We're here to help.</span>
+                </h2>
+
+                <p>
+                    Our support team is ready to help you
+                    with orders, products, returns and
+                    anything else you need.
+                </p>
+
+
+                <div class="contact-details">
+
+
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Email
+                            </span>
+
+                            <a href="mailto:hello@shopease.com">
+                                hello@shopease.com
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Phone
+                            </span>
+
+                            <a href="tel:+10000000000">
+                                +1 (000) 000-0000
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Address
+                            </span>
+
+                            <p>
+                                123 Market Street,
+                                New York, NY
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form
+                class="contact-form"
+                id="contactForm"
+            >
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="contactName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="contactEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="contactSubject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="How can we help?"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="contactMessage">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary btn-large"
+                >
+
+                    Send Message
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+
+        <div class="footer-main">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <a
+                    href="#"
+                    class="site-logo footer-logo"
+                >
+
+                    <span class="logo-mark">
+                        S
+                    </span>
+
+                    <span class="logo-text">
+                        Shop<span>Ease</span>
+                    </span>
+
+                </a>
+
+
+                <p>
+                    Making online shopping simple,
+                    enjoyable and accessible for everyone.
+                </p>
+
+
+                <div class="social-links">
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Twitter"
+                    >
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOP -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Shop
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#featured">
+                            All Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#categories">
+                            Fashion
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#categories">
+                            Electronics
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#categories">
+                            Shoes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#categories">
+                            Accessories
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#deals">
+                            Sale
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CUSTOMER SERVICE -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Customer Service
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#contact">
+                            Contact Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#orders">
+                            Track Order
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#returns">
+                            Returns & Refunds
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#shipping">
+                            Shipping Information
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#faq">
+                            FAQs
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COMPANY -->
+
+            <div class="footer-column">
+
+                <h3>
+                    Company
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#about">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#careers">
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#privacy">
+                            Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#terms">
+                            Terms & Conditions
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ShopEase. All rights reserved.
+            </p>
+
+
+            <div class="payment-methods">
+
+                <span>
+                    We accept
+                </span>
+
+                <i class="fa-brands fa-cc-visa"></i>
+
+                <i class="fa-brands fa-cc-mastercard"></i>
+
+                <i class="fa-brands fa-cc-amex"></i>
+
+                <i class="fa-brands fa-cc-paypal"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     CART DRAWER
+     ========================================================= -->
+
+<div
+    class="overlay"
+    id="overlay"
+    aria-hidden="true"
+></div>
+
+
+<aside
+    class="cart-drawer"
+    id="cartDrawer"
+    aria-label="Shopping cart"
+    aria-hidden="true"
+>
+
+
+    <div class="drawer-header">
+
+        <div>
+
+            <span class="drawer-eyebrow">
+                Your Shopping Bag
+            </span>
+
+            <h2>
+                Cart
+            </h2>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="drawer-close"
+            id="cartDrawerClose"
+            aria-label="Close cart"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <!-- CART ITEMS -->
+
+    <div
+        class="cart-items"
+        id="cartItems"
+    >
+
+        <!-- JavaScript renders items here -->
+
+    </div>
+
+
+    <!-- CART FOOTER -->
+
+    <div class="cart-drawer-footer">
+
+
+        <div class="cart-summary-row">
+
+            <span>
+                Subtotal
+            </span>
+
+            <strong class="cart-subtotal">
+                $0.00
+            </strong>
+
+        </div>
+
+
+        <p class="cart-note">
+            Shipping and taxes are calculated at checkout.
+        </p>
+
+
+        <button
+            type="button"
+            class="btn btn-primary btn-full checkout-button"
+            id="checkoutButton"
+        >
+
+            Proceed to Checkout
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+
+        <button
+            type="button"
+            class="btn btn-text btn-full continue-shopping"
+            id="continueShopping"
+        >
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- =========================================================
+     WISHLIST DRAWER
+     ========================================================= -->
+
+<aside
+    class="wishlist-drawer"
+    id="wishlistDrawer"
+    aria-label="Wishlist"
+    aria-hidden="true"
+>
+
+
+    <div class="drawer-header">
+
+        <div>
+
+            <span class="drawer-eyebrow">
+                Saved Products
+            </span>
+
+            <h2>
+                Wishlist
+            </h2>
+
+        </div>
+
+
+        <button
+            type="button"
+            class="drawer-close"
+            id="wishlistDrawerClose"
+            aria-label="Close wishlist"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="wishlist-items"
+        id="wishlistItems"
+    >
+
+        <!-- JavaScript renders wishlist here -->
+
+    </div>
+
+</aside>
+
+
+<!-- =========================================================
+     QUICK VIEW MODAL
+     ========================================================= -->
+
+<div
+    class="modal"
+    id="productModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalProductName"
+    >
+
+
+        <button
+            type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close product preview"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="modal-product-grid">
+
+
+            <!-- MODAL IMAGE -->
+
+            <div class="modal-image-wrapper">
+
+                <img
+                    src=""
+                    alt=""
+                    class="modal-product-image"
+                    id="modalProductImage"
+                >
+
+            </div>
+
+
+            <!-- MODAL CONTENT -->
+
+            <div class="modal-product-content">
+
+                <span
+                    class="modal-product-category"
+                    id="modalProductCategory"
+                >
+                    Product
+                </span>
+
+
+                <h2
+                    class="modal-product-name"
+                    id="modalProductName"
+                >
+                    Product Name
+                </h2>
+
+
+                <div class="modal-rating">
+
+                    <div class="stars">
+
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+
+                    </div>
+
+                    <span>
+                        4.8
+                    </span>
+
+                </div>
+
+
+                <div
+                    class="modal-product-price"
+                    id="modalProductPrice"
+                >
+                    $0.00
+                </div>
+
+
+                <p
+                    class="modal-product-description"
+                    id="modalProductDescription"
+                >
+                    Premium quality product designed
+                    for everyday use.
+                </p>
+
+
+                <!-- MODAL QUANTITY -->
+
+                <div class="modal-quantity">
+
+                    <span>
+                        Quantity
+                    </span>
+
+
+                    <div class="quantity-control">
+
+                        <button
+                            type="button"
+                            class="quantity-decrease"
+                            aria-label="Decrease quantity"
+                        >
+                            −
+                        </button>
+
+                        <input
+                            type="number"
+                            id="modalQuantity"
+                            value="1"
+                            min="1"
+                            max="99"
+                        >
+
+                        <button
+                            type="button"
+                            class="quantity-increase"
+                            aria-label="Increase quantity"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="modal-actions">
+
+                    <button
+                        type="button"
+                        class="btn btn-primary modal-add-cart"
+                        id="modalAddCart"
+                    >
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                        Add to Cart
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="btn btn-icon modal-wishlist"
+                        id="modalWishlist"
+                        aria-label="Add to wishlist"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     TOAST NOTIFICATION
+     ========================================================= -->
+
+<div
+    class="site-notification"
+    id="siteNotification"
+    role="status"
+    aria-live="polite"
+>
+
+    <div class="notification-icon">
+
+        <i class="fa-solid fa-check"></i>
+
+    </div>
+
+    <span class="notification-message">
+        Product added successfully.
+    </span>
+
+    <button
+        type="button"
+        class="notification-close"
+        aria-label="Close notification"
+    >
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+</div>
+
+
+<!-- =========================================================
+     SCROLL TO TOP
+     ========================================================= -->
+
+<button
+    type="button"
+    class="scroll-to-top"
+    id="scrollToTop"
+    aria-label="Scroll to top"
+>
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<!-- =========================================================
+     MAIN JAVASCRIPT
+     ========================================================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
